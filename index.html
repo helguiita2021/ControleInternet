@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Ponto de Internet</title>
+    <link rel="stylesheet" href="index.css">
+    <script src='rede.js'></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Cadastro de Ponto de Internet</h1>
+        
+        <form id="cadastro-form">
+            <section>
+                <h2>Informações do Ponto</h2>
+                <label for="local">Local de Instalação:</label>
+                <input type="text" id="local" name="local" required>
+
+                <label for="velocidade">Velocidade do Ponto (Mbps):</label>
+                <input type="number" id="velocidade" name="velocidade" required>
+
+                <label for="computadores">Número de Computadores:</label>
+                <input type="number" id="computadores" name="computadores" required>
+            </section>
+            
+            <section>
+                <h2>Cadastro de Computadores</h2>
+                <div id="computadores-list">
+                    <div class="computador-item">
+                        <label for="mac1">MAC do Computador 1:</label>
+                        <input type="text" id="mac1" name="mac1">
+                        <label for="usuario1">Usuário:</label>
+                        <input type="text" id="usuario1" name="usuario1">
+                    </div>
+                </div>
+                <button type="button" onclick="adicionarComputador()">Adicionar Computador</button>
+            </section>
+
+            <section>
+                <h2>Cadastro de Rede Wi-Fi</h2>
+                <label for="ssid">SSID da Rede:</label>
+                <input type="text" id="ssid" name="ssid" required>
+
+                <label for="senha">Senha da Rede Wi-Fi:</label>
+                <input type="password" id="senha" name="senha" required>
+            </section>
+
+            <!-- Botão para gerar o relatório -->
+            <button type="button" onclick="gerarEbaixarRelatorio()">Gerar Relatório</button>
+        </form>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
